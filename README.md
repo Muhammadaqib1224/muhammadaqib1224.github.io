@@ -4,10 +4,12 @@ Website of Muhammad Aqib, public health researcher, University of Haripur, Pakis
 
 The website: https://muhammadaqib1224.github.io/
 
-- `index.html` is the main page: text, design and the list of events
-- `activities` is the page of all activities, year by year
-- `research`, `training`, `field-work`, `public-health-society`, `social-health-protection-programme` and `cv` are pages about one topic each
-- `photos` and `logos` hold the pictures of the main page
-- `b` holds the full photos of the album, three in each file
-- `w` holds the small photos of the album
-- `fonts` holds the letters used on the website
+- `index.html` is the main page
+- `gallery` is the photo gallery, 128 photos in nine groups
+- `activities` is the list of all activities, year by year
+- `field-work`, `public-health-society`, `social-health-protection-programme`, `research` and `training` are the pages about one topic
+- `cv` is the curriculum vitae
+- `style.css` holds the design and `site.js` the menu, the gallery and the activity filter
+- `photos` and `logos` hold the pictures and `fonts` the letters used on the website
+
+The branch `old-version` keeps the website as it was before December 2026.
