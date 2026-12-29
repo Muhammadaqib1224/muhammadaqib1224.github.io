@@ -1,7 +1,7 @@
-ma-serif.woff2 is a smaller version of Source Serif 4 (one weight, Latin letters).
+archivo-wide.woff2 is a smaller version of Archivo (one width, Latin letters).
 source-sans-3.woff2 is Source Sans 3.
 
-Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
